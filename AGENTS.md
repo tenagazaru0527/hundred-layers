@@ -33,6 +33,7 @@
 - Issue・Pull Requestの作成・更新時は、`CONTRIBUTING.md`の命名・本文ルールに従う。
 - Human Verificationが残る場合、自動検証とPR作成後に `REVIEW_REQUIRED` として停止し、未確認項目を人間へ引き渡す。
 - Agent自身はmergeしない。
+- PR受入で既知問題の再発や次回も使える手戻りの知見が出た場合は、[共通ルール「レビューとPR受入」（固定版 b95bc57）](https://github.com/tenagazaru0527/ai-development-environment/blob/b95bc57bcac78724df121d0c67a50f3674ce2bd6/docs/VERIFICATION_SCOPE.md#レビューとpr受入)を参照し、PJ内への記録・共通側への提案を既存の受入記録で判断する。次の類似案件で実際の参照・適用と負担を確認し、毎PRの振り返りは追加しない。
 
 ### Pull Requestの影響範囲と検証状態
 
