@@ -33,7 +33,8 @@
 - Issue・Pull Requestの作成・更新時は、`CONTRIBUTING.md`の命名・本文ルールに従う。
 - Human Verificationが残る場合、自動検証とPR作成後に `REVIEW_REQUIRED` として停止し、未確認項目を人間へ引き渡す。
 - Agent自身はmergeしない。
-- PR受入で既知問題の再発や次回も使える手戻りの知見が出た場合は、[共通ルール「レビューとPR受入」（固定版 b95bc57）](https://github.com/tenagazaru0527/ai-development-environment/blob/b95bc57bcac78724df121d0c67a50f3674ce2bd6/docs/VERIFICATION_SCOPE.md#レビューとpr受入)を参照し、PJ内への記録・共通側への提案を既存の受入記録で判断する。次の類似案件で実際の参照・適用と負担を確認し、毎PRの振り返りは追加しない。
+- 実装・検証担当は、1件の作業を提出・引き渡す前に毎回、次の類似案件の着手・実装・検証を変えられる知見がないか確認する。再発・手戻りだけでなく、先に問題を防げた確認方法やうまくいった手順も対象とする。有用な知見があれば、根拠と「次回いつ・何を確認するか」を既存の提出記録に短く残す。該当がなければ報告欄は追加しない。個別の依頼文への再掲に頼らない。
+- 知見を受け取った本線は、[共通ルール「レビューとPR受入」（固定版 1e5044d）](https://github.com/tenagazaru0527/ai-development-environment/blob/1e5044d8e6863fdd858c31f321613e5be3ae46a2/docs/VERIFICATION_SCOPE.md#レビューとpr受入)に従い、PJ内に残すか・共通側へ提案するかを既存のPR受入記録で判断する。次の類似案件では着手時に参照し、実際の依頼・検証への適用と負担を既存の記録で確認する。新しい台帳・提出ゲート・Human承認・定例振り返りは追加しない。
 
 ### Pull Requestの影響範囲と検証状態
 
